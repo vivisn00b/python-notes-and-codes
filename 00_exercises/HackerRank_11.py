@@ -34,12 +34,16 @@ def solve(s):
     # formatted_s = s.title()
     # return formatted_s
     
-    final_s = []
-    s_list = s.split()
-    for i in s_list:
-        i = i[0].upper() + i[1:]
-        final_s.append(i)
-    return " ".join(final_s)
+    # final_s = []
+    # s_list = s.split()
+    # for i in s_list:
+    #     i = i[0].upper() + i[1:]
+    #     final_s.append(i)
+    # return " ".join(final_s)
+
+    for i in s.split():
+        s = s.replace(i,i.capitalize())
+    return s
 
 if __name__ == '__main__':
     fptr = open(os.environ['OUTPUT_PATH'], 'w')
