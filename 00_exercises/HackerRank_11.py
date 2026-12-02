@@ -1,0 +1,53 @@
+# You are asked to ensure that the first and last names of people begin with a capital letter in their passports. For example, alison heck should be capitalised correctly as Alison Heck.
+
+# Given a full name, your task is to capitalize the name appropriately.
+
+# Input Format
+
+# A single line of input containing the full name, .
+
+# Constraints
+
+# The string consists of alphanumeric characters and spaces.
+# Note: in a word only the first character is capitalized. Example 12abc when capitalized remains 12abc.
+
+# Output Format
+
+# Sample Input
+# chris alan
+
+# Sample Output
+# Chris Alan
+
+# https://www.hackerrank.com/challenges/capitalize/problem?isFullScreen=true
+
+#!/bin/python3
+
+import math
+import os
+import random
+import re
+import sys
+
+# Complete the solve function below.
+def solve(s):
+    # formatted_s = s.title()
+    # return formatted_s
+    
+    final_s = []
+    s_list = s.split()
+    for i in s_list:
+        i = i[0].upper() + i[1:]
+        final_s.append(i)
+    return " ".join(final_s)
+
+if __name__ == '__main__':
+    fptr = open(os.environ['OUTPUT_PATH'], 'w')
+
+    s = input()
+
+    result = solve(s)
+
+    fptr.write(result + '\n')
+
+    fptr.close()
